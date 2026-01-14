@@ -1,0 +1,17 @@
+{
+  "type": "container",
+  "properties": {
+    "alignment": "center"
+  },
+  "child": {
+    "type": "sprite_animation",
+    "properties": {
+      "imageUrl": "https://www.spriters-resource.com/media/assets/136/139234.png",
+      "frameCount": 6,
+      "frameWidth": 34,
+      "frameHeight": 24,
+      "rowIndex": 1,
+      "frameDuration": 120
+    }
+  }
+}
